@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    background-color: #040404;
+  }
+  
+  body {
+    background-color: #040404;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Ultra dark high-contrast scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #040404;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1c1c22;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #D10A24;
+    box-shadow: 0 0 10px #D10A24;
+  }
+}
+
+/* Typography styles */
+.font-display {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* High Contrast Metallic gradient text */
+.text-metallic {
+  background: linear-gradient(135deg, #FFFFFF 0%, #E4E4E7 40%, #71717A 75%, #FFFFFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.9));
+}
+
+.text-red-metallic {
+  background: linear-gradient(135deg, #FF7B88 0%, #D10A24 45%, #66000D 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 25px rgba(209, 10, 36, 0.75));
+}
+
+/* Dramatic High Contrast Studio Shadows */
+.shadow-deep-studio {
+  box-shadow: 0 35px 90px -15px rgba(0, 0, 0, 0.98), 0 0 45px rgba(0, 0, 0, 0.95);
+}
+
+.shadow-high-contrast {
+  box-shadow: 0 25px 60px -10px rgba(0, 0, 0, 0.96), 0 0 2px 1px rgba(255, 255, 255, 0.08);
+}
+
+.shadow-red-dramatic {
+  box-shadow: 0 0 50px -5px rgba(209, 10, 36, 0.65), 0 30px 70px -15px rgba(0, 0, 0, 0.98);
+}
+
+.box-studio-reflection {
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.18), 0 30px 60px -15px rgba(0, 0, 0, 0.98);
+}
+
+/* High Contrast Vehicle Image Enhancement */
+.car-high-contrast {
+  filter: contrast(125%) brightness(103%) saturate(118%);
+}
+
+/* Pitch Black High Contrast Card Panels */
+.card-contrast-dark {
+  background-color: #09090c;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 30px 80px -15px rgba(0, 0, 0, 0.98), inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel {
+  background: rgba(10, 10, 13, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 30px 80px -15px rgba(0, 0, 0, 0.95);
+}
+
+.glass-panel-hover {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(16, 16, 20, 0.95);
+  border-color: rgba(209, 10, 36, 0.6);
+  transform: translateY(-4px);
+  box-shadow: 0 30px 70px -10px rgba(209, 10, 36, 0.35), 0 40px 90px -20px rgba(0, 0, 0, 0.98);
+}
+
+/* Dark studio floor mirror reflection with deep vignette */
+.studio-reflective-floor {
+  position: relative;
+}
+.studio-reflective-floor::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 220px;
+  background: linear-gradient(to top, #040404 35%, transparent 100%);
+  pointer-events: none;
+}

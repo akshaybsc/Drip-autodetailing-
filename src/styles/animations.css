@@ -1,0 +1,103 @@
+/* DRIP AUTO DETAILING — CINEMATIC MOTION & ANIMATIONS */
+
+@keyframes redLaserSweep {
+  0% {
+    left: -30%;
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    left: 130%;
+    opacity: 0;
+  }
+}
+
+@keyframes specularGleam {
+  0% {
+    transform: translateX(-120%) rotate(25deg);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateX(220%) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+@keyframes dropletDrop {
+  0% {
+    transform: scale(0.6) translateY(-5px);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1) translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) translateY(0);
+    opacity: 0.9;
+  }
+}
+
+@keyframes scannerSweep {
+  0%, 100% {
+    transform: translateY(0%);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(100%);
+    opacity: 1;
+  }
+}
+
+@keyframes waterPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(0, 163, 255, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 25px rgba(0, 163, 255, 0.7));
+  }
+}
+
+.animate-laser-sweep {
+  animation: redLaserSweep 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-specular {
+  animation: specularGleam 4s ease-in-out infinite;
+}
+
+.animate-scanner-sweep {
+  animation: scannerSweep 3s ease-in-out infinite alternate;
+}
+
+/* Red laser beam bar */
+.laser-beam-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #D10A24;
+  box-shadow: 0 0 15px #D10A24, 0 0 30px #D10A24, 0 0 50px rgba(209, 10, 36, 0.9);
+  pointer-events: none;
+}
+
+/* Water droplet realistic beading styles */
+.water-bead {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.4) 25%, rgba(100, 180, 255, 0.2) 60%, rgba(20, 40, 60, 0.4) 100%);
+  box-shadow: 
+    inset 1px 1px 3px rgba(255, 255, 255, 0.8),
+    inset -1px -1px 3px rgba(0, 0, 0, 0.6),
+    0 4px 8px rgba(0, 0, 0, 0.6),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(1px);
+}
